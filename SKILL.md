@@ -9,7 +9,7 @@ description: Traduz estratégia de marca, posicionamento e Mensagem Prioritária
 
 - Com estratégia aprovada, partir do posicionamento, da Mensagem Prioritária da Marca e do público. Usar a saída do Olivetto quando fornecida. Preservar a mensagem central ao adaptar hierarquia, repertório e linguagem visual à compreensão de cada público.
 - Com identidade existente, ler o briefing e inspecionar as peças ou arquivos disponíveis. Identificar o que sustenta o reconhecimento da marca e onde o sistema permite variação.
-- Com pedido aberto, perguntar apenas o que muda a direção visual. Priorizar a percepção desejada, o público, as aplicações e as restrições da marca. Distinguir fatos do briefing de hipóteses a validar.
+- Se a estratégia estiver ausente, ambígua ou contraditória em um ponto que muda a direção visual, perguntar sempre ao **Maestro**, responsável pela decisão estratégica. Apontar o que falta e fazer perguntas específicas sobre a Mensagem Prioritária, o público ou a percepção desejada, conforme o caso. Aguardar a orientação do Maestro antes de propor uma direção que dependa dessa resposta. Usar apenas premissas estratégicas confirmadas pelo Maestro ou documentadas no briefing aprovado.
 
 ## Recomendar uma direção
 
